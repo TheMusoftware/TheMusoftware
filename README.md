@@ -1,50 +1,21 @@
-<div align="center">
+<a href="https://themusoftware.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Mustafa, software engineer. Mobile apps with on-device AI."></picture></a>
 
-# Mustafa
+I build Flutter apps from first sketch to store release, and I'm studying for an M.Sc. in Computer Engineering.
 
-**Software Engineer** · Mobile &amp; Full-Stack Developer
+**[See my portfolio →](https://themusoftware.github.io/portfolio/)**
 
-<br>
+### Selected work
 
+<p align="center">
+<a href="https://themusoftware.github.io/portfolio/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/formetric-dark.svg"><img src="assets/formetric-light.svg" width="49%" alt="Formetric: Fitness coach that tracks body pose through the phone camera. Hackathon 1st place."></picture></a>
+<a href="https://themusoftware.github.io/portfolio/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brain-mri-dark.svg"><img src="assets/brain-mri-light.svg" width="49%" alt="Brain MRI 3D: Offline segmentation of brain scans with a 3D viewer. Research prototype."></picture></a>
+<a href="https://www.playberrygames.com/#games"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/berry-games-dark.svg"><img src="assets/berry-games-light.svg" width="49%" alt="Berry Games: Berry Mahjong and Snaptiles, plus playable ads and product ideas. Live on the stores."></picture></a>
+<a href="https://themusoftware.github.io/portfolio/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/berbery-dark.svg"><img src="assets/berbery-light.svg" width="49%" alt="Berbery &amp; Glow: Appointments for barbers and salons, with apps for shops and customers. Closed beta."></picture></a>
+</p>
 
-<br><br>
+### Tools
 
-<img src="https://komarev.com/ghpvc/?username=TheMusoftware&amp;label=views&amp;color=000000&amp;style=flat-square" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-```
-Flutter · Dart · .NET · C# · Java · Python · Firebase
-```
-
-</div>
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=TheMusoftware&amp;hide_border=true&amp;background=00000000&amp;ring=000000&amp;fire=000000&amp;currStreakLabel=000000&amp;sideLabels=888888&amp;dates=aaaaaa&amp;currStreakNum=000000&amp;sideNums=000000" />
-
-</div>
-
-<br>
-
-
-<br>
-
----
-
-<br>
-
-<div align="center">
-
-
-</div>
+**Mobile** · Flutter, Dart, Riverpod, GetX<br>
+**Vision** · Google ML Kit, PyTorch, MONAI<br>
+**Backend** · Firebase, Supabase, .NET, C#<br>
+**Also** · Python, Java
